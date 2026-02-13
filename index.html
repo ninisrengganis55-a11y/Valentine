@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+<style>
+body {
+  background: linear-gradient(to bottom right, #ff9aa2, #ffc3a0);
+  font-family: Arial;
+  text-align: center;
+  color: white;
+  padding: 50px;
+}
+button {
+  background: white;
+  color: #ff6f91;
+  border: none;
+  padding: 15px 25px;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+.hidden {
+  display: none;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Valentine ❤️</h1>
+<p>Click the button, baby.</p>
+
+<button onclick="showMessage()">Open</button>
+
+<div id="message" class="hidden">
+  <h2>I love you.</h2>
+  <p>
+  No matter the distance,<br>
+  no matter the time,<br>
+  you are my favorite person.<br><br>
+  Thank you for choosing me every day.<br>
+  — Nai ❤️
+  </p>
+
+  <button onclick="showFinal()">One more</button>
+</div>
+
+<div id="final" class="hidden">
+  <h2>You are my Valentine.</h2>
+  <p>Forever, okay?</p>
+</div>
+
+<script>
+function showMessage() {
+  document.getElementById("message").classList.remove("hidden");
+}
+function showFinal() {
+  document.getElementById("final").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
